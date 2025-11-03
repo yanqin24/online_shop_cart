@@ -1,0 +1,45 @@
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+  
+  .controls-logout {
+    background-color: #e53935;
+    border: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .controls-right {
+    display: flex;
+    gap: 0.75rem;
+  }
+  
+  .button-view-cart,
+  .button-view-products {
+    background: #ff9800;
+    border: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .button-view-products {
+    background: #1976d2;
+  }
+  
+  .button-view-products:hover {
+    background: #125ea7;
+  }
+  
+  .button-view-cart:hover {
+    background: #f57c00;
+  }
+  
